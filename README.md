@@ -37,3 +37,7 @@ The example configuration is a build fixture. Backend workflow tests require an 
 ![DocOnTime sign-in screen with empty fields](docs/screenshots/sign-in.png)
 
 The screenshot was captured from the verified web bundle with the bundled renderer served locally. It shows the empty sign-in form with fictional Firebase configuration and no authentication request.
+
+## Coursework and portfolio edition
+
+The prototype connects appointment screens to registration, sign-in and profile workflows. My implementation includes Dart screens and navigation, Firebase calls, and Provider-managed notification state. The academic report remains private because its historic screenshots and configuration have not been cleared for publication. The public build illustrates the interface using fictional configuration.
