@@ -1,16 +1,27 @@
 # DocOnTime Healthcare Appointment Prototype
 
-DocOnTime is an HND Applied Programming and Design Principles project implemented in Flutter and Dart. The source connects to Firebase Authentication and Cloud Firestore and models a healthcare appointment workflow with synthetic data as the intended portfolio test setup.
+An HND Applied Programming and Design Principles project implemented in Flutter and Dart. The recovered screens use Firebase Authentication and Firestore for account and appointment workflows. Provider manages in-app notification state.
 
-## Source review
+## Source included
 
-- Email and password authentication, sign-up validation and navigation from sign-in to the dashboard.
-- User profile documents and appointment records stored in Firestore. Several lists query by the current user's ID.
-- Appointment creation, search, editing and cancellation, plus patient and billing views derived from appointment records.
-- In-app notifications using Provider state and reusable appointment card widgets.
+- `lib/` contains the Flutter screens, navigation, data calls, and notification state.
+- `web/` provides the web entry point.
+- `test/` contains the notification state test.
+- [firebase.example.json](firebase.example.json) contains fictitious values for compilation. The original Firebase configuration, data, and artwork are excluded. Built-in icons replace archived assets.
 
-## Verification and status
+## Reproduce the checks
 
-Reviewed the Dart source and package manifest. The SDK constraint is Dart 3.5.4-compatible and the source pins its Firebase dependencies in the lockfile. The archived test directory is empty. The original Flutter SDK path is unavailable on this Mac, so analysis, build and emulator execution remain outstanding. No Firebase project was contacted.
+Use Flutter 3.24.5 and Dart 3.5.4.
 
-The original configuration points at an existing Firebase project. Before using the app, regenerate project configuration for an isolated test app, use synthetic records, and verify Firebase security rules independently. Client-side filtering is insufficient to establish authorization. Check the declared logo path on case-sensitive filesystems and verify that the asset can be shared.
+```sh
+flutter pub get
+flutter analyze --no-pub
+flutter test --no-pub
+flutter build web --no-pub --dart-define-from-file=firebase.example.json
+```
+
+## Verification and runtime scope
+
+Static analysis reported no issues. The notification state test passed using a fictional reminder, and the web build completed with the included fictitious Firebase configuration.
+
+The example configuration is a build fixture. Backend workflow tests require an isolated Firebase environment, appropriate rules, and fictional accounts and appointment records. Authentication against a backend, Firestore authorization, Android and iOS builds, and live appointment workflows remain unverified. This coursework prototype is suitable for demonstration with synthetic data.
