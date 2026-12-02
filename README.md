@@ -25,3 +25,15 @@ flutter build web --no-pub --dart-define-from-file=firebase.example.json
 Static analysis reported no issues. The notification state test passed using a fictional reminder, and the web build completed with the included fictitious Firebase configuration.
 
 The example configuration is a build fixture. Backend workflow tests require an isolated Firebase environment, appropriate rules, and fictional accounts and appointment records. Authentication against a backend, Firestore authorization, Android and iOS builds, and live appointment workflows remain unverified. This coursework prototype is suitable for demonstration with synthetic data.
+
+## Technical walkthrough
+
+![Architecture and verification diagram](docs/architecture.png)
+
+[Read the implementation and verification notes](docs/technical-notes.md).
+
+### Compiled sign-in screen
+
+![DocOnTime sign-in screen with empty fields](docs/screenshots/sign-in.png)
+
+The screenshot was captured from the verified web bundle with the bundled renderer served locally. It shows the empty sign-in form with fictional Firebase configuration and no authentication request.
