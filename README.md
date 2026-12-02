@@ -40,4 +40,6 @@ The screenshot was captured from the verified web bundle with the bundled render
 
 ## Coursework and portfolio edition
 
-The prototype connects appointment screens to registration, sign-in and profile workflows. My implementation includes Dart screens and navigation, Firebase calls, and Provider-managed notification state. The academic report remains private because its historic screenshots and configuration have not been cleared for publication. The public build illustrates the interface using fictional configuration.
+The prototype connects appointment screens to registration, sign-in and profile workflows. My implementation includes Dart screens and navigation, Firebase calls, and Provider-managed notification state. The complete academic report remains private because its historic screenshots and configuration have not been cleared for publication. The public build illustrates the interface using fictional configuration.
+
+The [selected original report pages](docs/academic-report-excerpts.pdf) discuss manual and automated testing trade-offs and healthcare workflow design. These pages describe historical coursework. Current verification covers the web build and the included notification test.
